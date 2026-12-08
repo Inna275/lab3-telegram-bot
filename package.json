@@ -1,0 +1,14 @@
+{
+  "name": "lab3-telegram-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot with menu and AI integration",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --env-file=.env dev.js",
+    "start": "node --env-file=.env dev.js"
+  },
+  "dependencies": {
+    "grammy": "^1.48.0",
+    "groq-sdk": "^1.6.0"
+  }
+}
